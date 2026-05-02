@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Food Recipe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('https://www.pixelstalk.net/wp-content/uploads/2016/08/Food-best-hd-photos.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            transition: background-color 0.5s, color 0.5s;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            font-size: 36px;
+        }
+        h2 {
+            font-size: 28px;
+        }
+        .category {
+            margin-bottom: 20px;
+        }
+        .category button {
+            font-size: 20px;
+            display: inline-block;
+            margin-top: 5px;
+            padding: 10px 20px;
+            cursor: pointer;
+            background-color: #555;
+            color: white;
+            border: none;
+            border-radius: 6px;
+        }
+        .footer {
+            color: #777;
+            font-size: 18px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        .dark-mode {
+            background-color: rgba(20, 20, 20, 0.9);
+            color: white;
+        }
+        .dark-mode .container {
+            background: rgba(40, 40, 40, 0.95);
+        }
+        .theme-toggle {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>FOOD RECIPES</h1>
+        
+        <div class="contents">
+            <h2>CONTENTS</h2>
+            <div class="category">
+                <h2>VEG</h2>
+                <button onclick="goToPage('veg.html')">Click Here</button>
+            </div>
+            <div class="category">
+                <h2>NON-VEG</h2>
+                <button onclick="goToPage('nonveg.html')">Click Here</button>
+            </div>
+            <div class="category">
+                <h2>KERALA STYLE</h2>
+                <button onclick="goToPage('kerala.html')">Click Here</button>
+            </div>
+            <div class="category">
+                <h2>NORTH INDIAN</h2>
+                <button onclick="goToPage('north_indian.html')">Click Here</button>
+            </div>
+            <div class="category">
+                <h2>SOUTH INDIAN</h2>
+                <button onclick="goToPage('south_indian.html')">Click Here</button>
+            </div>
+
+            <button class="theme-toggle" onclick="toggleTheme()">Dark Mode</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2025 Food Recipes. All rights reserved. Created by Paulbin
+    </div>
+
+    <script>
+        window.onload = function() {
+            alert("Welcome to Food Recipes! Explore delicious dishes.");
+        };
+
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+        }
+        function goToPage(pageUrl) {
+            window.location.href = pageUrl;
+        }
+    </script>
+
+</body>
+</html>
